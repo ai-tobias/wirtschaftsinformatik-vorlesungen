@@ -29,11 +29,15 @@ Jede Vorlesung umfasst 12 Termine à 90 Minuten und etwa 150 Stunden Arbeit eins
 
 1. **Forke das Repository** oder lade es herunter. Alles ist Markdown und lässt sich auf GitHub, in einem Editor oder in Obsidian lesen.
 2. **Lies die [Fallstudie](FALLSTUDIE.md).** Velora, ein erfundener Hersteller von E-Bikes, begleitet alle Termine.
-3. **Arbeite Termin für Termin:** Lernziele lesen, Text durcharbeiten, die Velora-Aufgaben in deiner eigenen Datei lösen, dann die Kontrollfragen beantworten, *bevor* du die Lösungshinweise aufklappst.
+3. **Arbeite Termin für Termin:** Lernziele lesen, Text durcharbeiten, die Velora-Aufgaben in deiner eigenen Datei lösen und mit den Lösungshinweisen der Vorlesung vergleichen, dann die Kontrollfragen beantworten, *bevor* du die Hinweise aufklappst. Rechne mit etwa sechs bis sieben Stunden je Termin.
 4. **Hake ab** in [FORTSCHRITT.md](FORTSCHRITT.md). In deinem Fork siehst du so, wie weit du bist.
-5. **Schließe jede Vorlesung mit ihrem Abschlussprojekt ab.** Nach allen fünf hast du ein vollständiges Konzept für die Erneuerung der Velora-IT.
+5. **Schließe jede Vorlesung mit ihrem Abschlussprojekt ab** und teste dich mit der Probeklausur, die einen neuen Fall verwendet. Nach allen fünf hast du ein vollständiges Konzept für die Erneuerung der Velora-IT.
 
 Die Literaturangaben am Ende jedes Termins führen weiter. Wo möglich, sind frei zugängliche Quellen und DOIs verlinkt. Eine Übersicht der Standardwerke steht in [LITERATUR.md](LITERATUR.md).
+
+## Für Lehrende
+
+Wer das Material in einer Lehrveranstaltung einsetzen will, findet Sitzungsformat, Aufwand und Prüfungsformen in [LEHRENDE.md](LEHRENDE.md).
 
 ## Was dieser Kurs ist und was nicht
 

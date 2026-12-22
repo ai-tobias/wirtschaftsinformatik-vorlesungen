@@ -73,6 +73,8 @@ Eine strukturierte Auswahl verläuft in Stufen:
 3. Entwirf drei Szenarien, die jeder Anbieter in der Präsentation mit Velora-Daten vorführen muss.
 4. Welche Teile der Velora-Landschaft gehören in den ERP-Kern, welche bleiben eigenständige Dienste?
 
+Erwartungshorizont: [Lösungshinweise zu B·9](../loesungshinweise.md#b9)
+
 ## Kontrollfragen
 
 1. Was bedeutet Clean Core?

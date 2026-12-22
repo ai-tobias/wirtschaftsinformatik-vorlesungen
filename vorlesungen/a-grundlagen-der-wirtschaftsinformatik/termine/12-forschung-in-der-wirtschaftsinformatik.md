@@ -66,6 +66,8 @@ Ein Beispiel aus der Praxis: Die oft zitierten Zahlen zum Scheitern von IT-Proje
 
 Velora will wissen, ob ein KI-Assistent im Kundendienst die Bearbeitung von Garantiefällen beschleunigt. Entwirf eine Untersuchung: Welche Methode wählst du, was misst du, wie verhinderst du, dass das Ergebnis nur zeigt, dass die motiviertesten Beschäftigten das Werkzeug zuerst nutzen?
 
+Erwartungshorizont: [Lösungshinweise zu A·12](../loesungshinweise.md#a12)
+
 ## Kontrollfragen
 
 1. Was ist ein Artefakt in der gestaltungsorientierten Forschung?

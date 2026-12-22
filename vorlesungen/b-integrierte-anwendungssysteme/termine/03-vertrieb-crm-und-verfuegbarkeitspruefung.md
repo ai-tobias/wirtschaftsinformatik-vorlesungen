@@ -71,6 +71,8 @@ Die Grenze liegt dort, wo verbindliche Zusagen entstehen. Ein Assistent darf nur
 2. Das Händlerrabattsystem hat 14 Sonderregeln. Der Vertrieb will sie im neuen System eins zu eins nachbauen. Wie gehst du vor?
 3. Entwirf einen KI-gestützten Ablauf für Bestellungen per E-Mail. Welche Prüfungen sind Pflicht, bevor ein Auftrag bestätigt wird?
 
+Erwartungshorizont: [Lösungshinweise zu B·3](../loesungshinweise.md#b3)
+
 ## Kontrollfragen
 
 1. Was unterscheidet ATP und CTP?

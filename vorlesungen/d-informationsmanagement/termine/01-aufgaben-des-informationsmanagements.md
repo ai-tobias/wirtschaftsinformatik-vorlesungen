@@ -60,6 +60,8 @@ IT ist nicht mehr nur Sache der IT-Leitung. Nach dem NIS-2-Umsetzungsgesetz müs
 2. Velora hat eine IT-Leitung und drei Mitarbeitende. Wie würdest du die Aufgaben aus Abschnitt 3 verteilen? Was vergibst du nach außen?
 3. Im Vertrieb nutzen Mitarbeitende privat abgeschlossene KI-Dienste, um Händler-E-Mails zu beantworten. Wie gehst du damit um?
 
+Erwartungshorizont: [Lösungshinweise zu D·1](../loesungshinweise.md#d1)
+
 ## Kontrollfragen
 
 1. Welche drei Ebenen unterscheidet das Modell des Informationsmanagements?

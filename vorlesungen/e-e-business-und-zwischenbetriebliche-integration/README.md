@@ -8,6 +8,7 @@
 | **Voraussetzungen** | Vorlesungen A und B; C·6 und C·7 helfen bei den technischen Teilen |
 | **Fallstudie** | [Velora GmbH](../../FALLSTUDIE.md) |
 | **Abschluss** | Projekt „Velora vernetzt“ (siehe unten) |
+| **Üben und prüfen** | [Lösungshinweise](loesungshinweise.md) zu allen Velora-Aufgaben, [Probeklausur](pruefung.md) mit neuem Fall |
 
 ## Lernziele
 

@@ -8,6 +8,7 @@
 | **Voraussetzungen** | Vorlesung A, insbesondere A·3 (Integration), A·7–A·10 (Daten und Prozesse) |
 | **Fallstudie** | [Velora GmbH](../../FALLSTUDIE.md) |
 | **Abschluss** | Projekt „Velora integriert“ (siehe unten) |
+| **Üben und prüfen** | [Lösungshinweise](loesungshinweise.md) zu allen Velora-Aufgaben, [Probeklausur](pruefung.md) mit neuem Fall |
 
 ## Lernziele
 

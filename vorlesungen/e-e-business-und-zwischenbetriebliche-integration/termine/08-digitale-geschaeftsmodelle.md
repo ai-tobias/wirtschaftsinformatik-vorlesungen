@@ -67,6 +67,8 @@ Generative KI erlaubt neue Wertangebote, etwa individuelle Beratung in großem M
 2. Entwirf ein Abonnement „Velora Care“ mit Rad, Wartung und Versicherung für Unternehmen als Dienstradflotte. Fülle ein zweites Canvas aus.
 3. Welche Anwendungssysteme bräuchte Velora für dieses Modell, die heute fehlen? Welche Kennzahlen würdest du wöchentlich verfolgen?
 
+Erwartungshorizont: [Lösungshinweise zu E·8](../loesungshinweise.md#e8)
+
 ## Kontrollfragen
 
 1. Was unterscheidet Product as a Service vom Verkauf?

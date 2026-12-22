@@ -63,6 +63,8 @@ Für einen Hersteller mit Händlernetz ist das heikel. Ein eigener Shop konkurri
 2. Entwirf ein Modell „online bestellen, beim Händler abholen“, das die Händler einbindet. Welche Daten fließen zwischen Shop, Händler und ERP?
 3. Wie würdest du die Retourenquote für E-Bikes senken?
 
+Erwartungshorizont: [Lösungshinweise zu E·6](../loesungshinweise.md#e6)
+
 ## Kontrollfragen
 
 1. Welches System ist im Onlinehandel führend für Bestände und Aufträge?

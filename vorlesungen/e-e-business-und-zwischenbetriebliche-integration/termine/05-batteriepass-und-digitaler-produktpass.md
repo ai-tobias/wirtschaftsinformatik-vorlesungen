@@ -72,6 +72,8 @@ Der Produktpass wirkt wie eine Pflicht, schafft aber eine Datenbasis, die neue L
 2. Erstelle eine Liste der Daten, die Velora von den Akkulieferanten braucht, und entwirf den technischen Datenfluss.
 3. Plane die Umsetzung bis Februar 2027: Welche Schritte müssen wann erledigt sein? Welche Abhängigkeiten zur Seriennummernverfolgung (B·7) bestehen?
 
+Erwartungshorizont: [Lösungshinweise zu E·5](../loesungshinweise.md#e5)
+
 ## Kontrollfragen
 
 1. Für welche Batterien gilt der Batteriepass ab Februar 2027?

@@ -88,6 +88,8 @@ Das ist der Grund, warum operative Systeme fast immer auf relationalen Datenbank
 2. Schreibe die Abfrage: „Welche zehn Händler haben 2026 den höchsten Umsatz?“
 3. Schreibe die Abfrage für den Rückruf: „Welche Händler haben Räder mit Akkus der Charge X erhalten?“ Was fehlt Velora heute, um sie beantworten zu können?
 
+Erwartungshorizont: [Lösungshinweise zu A·8](../loesungshinweise.md#a8)
+
 ## Kontrollfragen
 
 1. Wozu dient ein Fremdschlüssel?

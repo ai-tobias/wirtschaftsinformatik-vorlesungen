@@ -70,6 +70,8 @@ Eine verbreitete Falle ist die „KI-Strategie“ als Sammlung von Pilotprojekte
 2. Erstelle eine Fähigkeitenlandkarte mit zwölf Fähigkeiten und ordne die heutigen Systeme zu.
 3. Ordne die sieben Velora-Systeme in das TIME-Portfolio ein.
 
+Erwartungshorizont: [Lösungshinweise zu D·2](../loesungshinweise.md#d2)
+
 ## Kontrollfragen
 
 1. Welche vier Bereiche verbindet das Strategic Alignment Model?

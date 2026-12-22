@@ -74,6 +74,8 @@ Kennzahlen machen Prozesse vergleichbar und steuerbar:
 1. Modelliere den Order-to-Cash-Prozess von Velora für Händlerbestellungen in BPMN, mit Pools für Händler und Velora und Lanes für Vertrieb, Produktion, Versand und Buchhaltung. Markiere alle Medienbrüche.
 2. Welche Zeitstempel bräuchte Velora, um diesen Prozess mit Process Mining zu untersuchen? In welchen Systemen liegen sie heute?
 
+Erwartungshorizont: [Lösungshinweise zu A·10](../loesungshinweise.md#a10)
+
 ## Kontrollfragen
 
 1. Was unterscheidet Sequenz- und Nachrichtenfluss in BPMN?

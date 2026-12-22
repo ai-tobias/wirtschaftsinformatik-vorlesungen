@@ -52,6 +52,8 @@ Cloud-Dienste verschieben Kosten von Investitionen zu laufenden Ausgaben und mac
 
 Velora muss das ERP-System in drei Jahren ersetzen. Stelle für „neues ERP im eigenen Rechenzentrum“ und „ERP als SaaS“ je drei Vor- und Nachteile gegenüber, mit Blick auf die vier Leute der IT-Abteilung. Welche Fragen musst du einem SaaS-Anbieter zu Verfügbarkeit, Ausstieg und Datenhoheit stellen?
 
+Erwartungshorizont: [Lösungshinweise zu A·6](../loesungshinweise.md#a6)
+
 ## Kontrollfragen
 
 1. Was ist der Unterschied zwischen PaaS und SaaS?

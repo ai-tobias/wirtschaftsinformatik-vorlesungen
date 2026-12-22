@@ -56,6 +56,8 @@ Hinter jeder Zahlung steht ein **Abgleich**: Welche Zahlung gehört zu welcher B
 2. Velora bietet Räder im Abonnement an (E·8). Welches Zahlungsverfahren eignet sich, und was passiert bei einer fehlgeschlagenen Abbuchung?
 3. Welche Prüfungen müssen laufen, bevor ein Rad nach einer Echtzeitüberweisung sofort versandt wird?
 
+Erwartungshorizont: [Lösungshinweise zu E·10](../loesungshinweise.md#e10)
+
 ## Kontrollfragen
 
 1. Warum sollte ein Händler Kartendaten nicht selbst speichern?

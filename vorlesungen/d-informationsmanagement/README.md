@@ -8,6 +8,7 @@
 | **Voraussetzungen** | Vorlesung A; B und C helfen beim Verständnis der Beispiele |
 | **Fallstudie** | [Velora GmbH](../../FALLSTUDIE.md) |
 | **Abschluss** | Projekt „Entscheidungsvorlage ERP-Erneuerung“ (siehe unten) |
+| **Üben und prüfen** | [Lösungshinweise](loesungshinweise.md) zu allen Velora-Aufgaben, [Probeklausur](pruefung.md) mit neuem Fall |
 
 ## Lernziele
 

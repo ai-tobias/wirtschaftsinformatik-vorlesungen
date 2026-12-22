@@ -50,6 +50,8 @@ Die Grenzen zwischen den Arten verschieben sich. Dispositionssysteme stützen si
 
 Ordne die sieben Systeme der Velora-Landschaft den vier Arten zu. Welche Art fehlt fast ganz, und welches der drei Ziele der Geschäftsführung leidet darunter?
 
+Erwartungshorizont: [Lösungshinweise zu A·2](../loesungshinweise.md#a2)
+
 ## Kontrollfragen
 
 1. Warum ist ein Informationssystem „soziotechnisch“?

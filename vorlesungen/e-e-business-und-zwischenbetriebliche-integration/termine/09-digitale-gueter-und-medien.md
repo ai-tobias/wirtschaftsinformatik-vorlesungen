@@ -54,6 +54,8 @@ Generative KI verschiebt die Ökonomie digitaler Güter noch einmal:
 2. Velora will Händlern ein kostenpflichtiges Schulungsangebot machen. Entwirf eine Versionierung mit drei Stufen.
 3. Velora erzeugt Produkttexte und Bilder mit KI. Welche Regeln gelten für Kennzeichnung und Rechte?
 
+Erwartungshorizont: [Lösungshinweise zu E·9](../loesungshinweise.md#e9)
+
 ## Kontrollfragen
 
 1. Warum führen First-Copy-Costs zu Größenvorteilen?

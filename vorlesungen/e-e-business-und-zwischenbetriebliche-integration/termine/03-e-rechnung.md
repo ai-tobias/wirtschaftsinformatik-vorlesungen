@@ -61,6 +61,8 @@ Deutschland ist Teil einer größeren Entwicklung. Viele EU-Staaten haben E-Rech
 2. Entwirf den automatisierten Rechnungseingang für Akku- und Rahmenlieferanten. Welcher Anteil der Rechnungen kann ohne Menschen durchlaufen, und wovon hängt das ab?
 3. Ein Lieferant schickt weiterhin PDFs ohne Datensatz. Wie gehst du ab 2027 damit um?
 
+Erwartungshorizont: [Lösungshinweise zu E·3](../loesungshinweise.md#e3)
+
 ## Kontrollfragen
 
 1. Ist eine PDF-Rechnung eine E-Rechnung?

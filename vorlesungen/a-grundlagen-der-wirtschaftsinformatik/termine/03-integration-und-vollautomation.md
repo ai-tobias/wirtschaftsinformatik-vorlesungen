@@ -70,6 +70,8 @@ Damit verschiebt sich auch das Integrationsraster. Ein Agent, der eine Bestellun
 1. Beschreibe die Verbindung zwischen Händlerportal und ERP mit dem Integrationsraster. Was ist das eigentliche Problem am nächtlichen Dateiexport?
 2. Nenne eine Aufgabe bei Velora, bei der Vollautomation sinnhaft wäre, und eine, bei der sie es nicht wäre. Begründe beides mit den drei Kriterien.
 
+Erwartungshorizont: [Lösungshinweise zu A·3](../loesungshinweise.md#a3)
+
 ## Kontrollfragen
 
 1. Warum reicht Datenintegration allein oft nicht aus?

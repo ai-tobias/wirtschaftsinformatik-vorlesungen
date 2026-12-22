@@ -76,6 +76,8 @@ Schnittstellen werden zunehmend auch von **KI-Agenten** genutzt. Ein Agent brauc
 2. Velora will das Feld `lieferwoche` durch `liefertermin` (Datum) ersetzen. Plane die Umstellung so, dass kein Händlersystem bricht.
 3. Ein Händler möchte seinen KI-Assistenten an die Schnittstelle anbinden. Welche Rechte gibst du ihm, welche nicht?
 
+Erwartungshorizont: [Lösungshinweise zu C·6](../loesungshinweise.md#c6)
+
 ## Kontrollfragen
 
 1. Warum sollten Adressen Ressourcen benennen statt Funktionen?

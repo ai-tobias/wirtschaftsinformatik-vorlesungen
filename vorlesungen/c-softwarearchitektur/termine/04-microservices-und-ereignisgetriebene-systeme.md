@@ -88,6 +88,8 @@ Container-Plattformen wie Kubernetes, verwaltete Ereignisdienste und Serverless-
 2. Welche Teile der Velora-Landschaft profitieren am meisten von Ereignissen? Entwirf drei Ereignisse mit Namen, Inhalt und Abnehmern.
 3. Der Webshop ruft synchron den Bestand ab. Welche Schutzmechanismen braucht der Aufruf, und was soll der Kunde sehen, wenn er fehlschlägt?
 
+Erwartungshorizont: [Lösungshinweise zu C·4](../loesungshinweise.md#c4)
+
 ## Kontrollfragen
 
 1. Was ist ein verteilter Monolith?

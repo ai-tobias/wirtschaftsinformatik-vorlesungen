@@ -49,6 +49,8 @@ Das Betriebssystem verwaltet Hardware und teilt sie zwischen Programmen auf. Es 
 
 Velora betreibt das ERP-System auf zwei physischen Servern im Keller des Verwaltungsgebäudes. Nenne drei Risiken dieses Aufbaus und für jedes eine Maßnahme, ohne gleich in die Cloud zu wechseln.
 
+Erwartungshorizont: [Lösungshinweise zu A·4](../loesungshinweise.md#a4)
+
 ## Kontrollfragen
 
 1. Was unterscheidet eine virtuelle Maschine von einem Container?

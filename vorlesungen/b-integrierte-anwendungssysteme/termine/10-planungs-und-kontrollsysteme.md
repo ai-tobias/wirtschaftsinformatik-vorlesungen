@@ -68,6 +68,8 @@ Planungs- und Kontrollsysteme sind Mittel, nicht Zweck. Ihr Nutzen entsteht in G
 2. Wo besteht bei deinen Kennzahlen die Gefahr von Goodharts Gesetz? Wie begegnest du ihr?
 3. Der Umsatz im März liegt 8 % unter Plan. Welche Zerlegungen brauchst du, um die Ursache zu finden?
 
+Erwartungshorizont: [Lösungshinweise zu B·10](../loesungshinweise.md#b10)
+
 ## Kontrollfragen
 
 1. Was bedeutet vertikale Integration bei Planungs- und Kontrollsystemen?

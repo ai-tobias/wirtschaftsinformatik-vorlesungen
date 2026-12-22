@@ -71,6 +71,8 @@ Sprachmodelle helfen bei unstrukturierten Belegen und bei Erläuterungen von Abw
 2. Welche Daten braucht Velora, um den Deckungsbeitrag je Händler zu berechnen? Woher kommen sie?
 3. Velora erhält ab 2027 strukturierte E-Rechnungen von fast allen Lieferanten. Welche Schritte im Rechnungseingang lassen sich dadurch automatisieren?
 
+Erwartungshorizont: [Lösungshinweise zu B·8](../loesungshinweise.md#b8)
+
 ## Kontrollfragen
 
 1. Was ist eine Belegkette?

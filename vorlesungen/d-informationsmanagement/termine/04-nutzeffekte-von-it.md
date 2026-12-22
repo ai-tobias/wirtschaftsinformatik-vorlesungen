@@ -75,6 +75,8 @@ Beide Befunde passen zu Schumanns Ansatz: Der Nutzen ist real, aber ungleich ver
 2. Welche Nutzeffekte entstehen erst durch die Integration von ERP und Händlerportal, nicht durch eines der Systeme allein?
 3. Velora erwägt einen KI-Assistenten für den Innendienst. Wie planst du die Nutzenmessung, damit das Ergebnis aussagekräftig ist?
 
+Erwartungshorizont: [Lösungshinweise zu D·4](../loesungshinweise.md#d4)
+
 ## Kontrollfragen
 
 1. Was ist das Produktivitätsparadoxon, und welche Erklärung hat sich bewährt?

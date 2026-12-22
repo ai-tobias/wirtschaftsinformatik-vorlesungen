@@ -57,6 +57,8 @@ Ohne geordnetes Änderungswesen weiß später niemand, welches Rad mit welchem B
 2. Velora wechselt den Akkulieferanten. Welche Schritte muss das Änderungswesen durchlaufen? Was muss mit den Seriennummern passieren?
 3. Welche Daten aus PLM braucht der künftige Batteriepass?
 
+Erwartungshorizont: [Lösungshinweise zu B·2](../loesungshinweise.md#b2)
+
 ## Kontrollfragen
 
 1. Warum gibt es verschiedene Stücklisten für dasselbe Produkt?

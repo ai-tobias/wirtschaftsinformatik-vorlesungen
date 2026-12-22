@@ -66,6 +66,8 @@ Modelle wie ADKAR (Awareness, Desire, Knowledge, Ability, Reinforcement) geben d
 2. Erstelle einen Migrationsplan für Händler-, Artikel- und Seriennummerndaten. Welche Historie übernimmst du?
 3. Der Innendienst befürchtet, dass das neue Händlerportal Stellen kostet. Wie gehst du vor?
 
+Erwartungshorizont: [Lösungshinweise zu D·9](../loesungshinweise.md#d9)
+
 ## Kontrollfragen
 
 1. Was ist der Hauptnachteil einer Stichtagsumstellung?

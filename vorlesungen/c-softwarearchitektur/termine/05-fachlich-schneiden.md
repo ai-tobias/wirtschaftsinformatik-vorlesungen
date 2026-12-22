@@ -64,6 +64,8 @@ Sprachmodelle helfen beim Analysieren vorhandener Dokumente und Codebasen, etwa 
 2. Zeichne eine Context Map mit mindestens fünf Kontexten und ihren Beziehungen. Wo braucht das neue Händlerportal eine Antikorruptionsschicht?
 3. Bereite ein Event Storming zum Ablauf „Garantiefall“ vor: Welche Ereignisse erwartest du, wer muss im Raum sein?
 
+Erwartungshorizont: [Lösungshinweise zu C·5](../loesungshinweise.md#c5)
+
 ## Kontrollfragen
 
 1. Was ist ein Bounded Context?

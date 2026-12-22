@@ -55,6 +55,8 @@ Eine Weiterentwicklung sind **Ereignisströme**. Statt einander abzufragen, meld
 
 Der Webshop sieht Bestände mit bis zu vier Stunden Verzögerung. Skizziere eine synchrone und eine asynchrone Lösung. Was passiert jeweils, wenn das ERP-System zwei Stunden ausfällt? Welche würdest du wählen?
 
+Erwartungshorizont: [Lösungshinweise zu A·5](../loesungshinweise.md#a5)
+
 ## Kontrollfragen
 
 1. Warum ist eine Schnittstelle ein Vertrag?

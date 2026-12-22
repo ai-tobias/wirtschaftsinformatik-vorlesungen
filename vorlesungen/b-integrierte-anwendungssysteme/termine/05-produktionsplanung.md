@@ -66,6 +66,8 @@ Deshalb sind die Termine klassischer MRP-Planung oft zu optimistisch, und Planer
 2. Velora plant in Tabellenkalkulationen. Welche drei Probleme dieser Lösung würde ein integriertes Planungssystem lösen? Welche Voraussetzungen müssen dafür in den Stammdaten erfüllt sein?
 3. Wie sollte Velora den Saisonverlauf (Spitze im Frühjahr) in der Programmplanung berücksichtigen, wenn die Montagekapazität konstant ist?
 
+Erwartungshorizont: [Lösungshinweise zu B·5](../loesungshinweise.md#b5)
+
 ## Kontrollfragen
 
 1. Was ist Vorlaufverschiebung?

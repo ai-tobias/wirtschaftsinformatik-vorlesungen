@@ -74,6 +74,8 @@ Grenzen: Ein Modell kann eine falsche Abfrage erzeugen, die ein plausibles Ergeb
 2. Welche Datenquellen müssen in das Data Warehouse, um die sieben Kennzahlen aus B·10 zu liefern? Welche Datenqualitätsprobleme erwartest du?
 3. Die Geschäftsführung will einen KI-Assistenten für Fragen an die Absatzdaten. Was muss vorher vorhanden sein?
 
+Erwartungshorizont: [Lösungshinweise zu B·11](../loesungshinweise.md#b11)
+
 ## Kontrollfragen
 
 1. Warum werden Analysen nicht direkt auf den operativen Systemen ausgeführt?

@@ -80,6 +80,8 @@ Dann lohnt es sich, einzelne Module herauszulösen (C·4). Ein guter modularer S
 2. Formuliere drei Architekturregeln als Tests, die bei jeder Auslieferung geprüft werden.
 3. Unter welchen Bedingungen würdest du ein Modul später herauslösen?
 
+Erwartungshorizont: [Lösungshinweise zu C·3](../loesungshinweise.md#c3)
+
 ## Kontrollfragen
 
 1. Was bedeuten hohe Kohäsion und niedrige Kopplung?

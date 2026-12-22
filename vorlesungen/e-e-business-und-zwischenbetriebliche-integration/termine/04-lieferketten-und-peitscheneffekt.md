@@ -55,6 +55,8 @@ Moderne Planungssysteme (B·5) bilden nicht nur das eigene Unternehmen ab, sonde
 2. Entwirf ein Programm, mit dem die 50 größten Händler ihre Abverkäufe und Bestände wöchentlich an Velora übermitteln. Was bieten wir ihnen dafür? Was regelt der Vertrag?
 3. Welche Informationen über Vorlieferanten braucht Velora für Akkus, um ein Ausfallrisiko früh zu erkennen?
 
+Erwartungshorizont: [Lösungshinweise zu E·4](../loesungshinweise.md#e4)
+
 ## Kontrollfragen
 
 1. Welche vier Ursachen des Peitscheneffekts nennen Lee, Padmanabhan und Whang?

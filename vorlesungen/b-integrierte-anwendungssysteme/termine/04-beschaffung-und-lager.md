@@ -71,6 +71,8 @@ KI unterstützt dabei an mehreren Stellen: bei Bedarfsprognosen, beim Auswerten 
 2. Der Akku hat zwölf Wochen Wiederbeschaffungszeit, Velora verbaut in der Saison 1.200 Akkus pro Woche. Velora hat nur einen Akkulieferanten. Welche Risiken siehst du, welche Maßnahmen schlägst du vor?
 3. Berechne den Meldebestand für Bremsscheiben: 900 Stück pro Woche, Wiederbeschaffungszeit drei Wochen, Sicherheitsbestand 1.000 Stück.
 
+Erwartungshorizont: [Lösungshinweise zu B·4](../loesungshinweise.md#b4)
+
 ## Kontrollfragen
 
 1. Was ist der Dreifachabgleich?

@@ -65,6 +65,8 @@ Ob ein Unternehmen betroffen ist, muss es selbst prüfen. Das BSI bietet dafür 
 2. Entwirf die Grundstruktur eines ISMS für Velora: Geltungsbereich, Rollen, die zehn wichtigsten Maßnahmen für das erste Jahr.
 3. Plane ein Planspiel „Ransomware am Montag in der Saison“. Welche Fragen muss das Spiel beantworten?
 
+Erwartungshorizont: [Lösungshinweise zu D·10](../loesungshinweise.md#d10)
+
 ## Kontrollfragen
 
 1. Was ist die Erklärung zur Anwendbarkeit?

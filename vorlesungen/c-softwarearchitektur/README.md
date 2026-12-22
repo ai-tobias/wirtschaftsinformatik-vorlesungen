@@ -8,6 +8,7 @@
 | **Voraussetzungen** | Vorlesung A, insbesondere A·4–A·8; Grundkenntnisse einer Programmiersprache helfen, sind aber nicht nötig (siehe den [Python-Selbstlernkurs](https://github.com/ai-tobias/python-selbstlernkurs)) |
 | **Fallstudie** | [Velora GmbH](../../FALLSTUDIE.md) |
 | **Abschluss** | Projekt „Architektur für Velora“ (siehe unten) |
+| **Üben und prüfen** | [Lösungshinweise](loesungshinweise.md) zu allen Velora-Aufgaben, [Probeklausur](pruefung.md) mit neuem Fall |
 
 ## Lernziele
 

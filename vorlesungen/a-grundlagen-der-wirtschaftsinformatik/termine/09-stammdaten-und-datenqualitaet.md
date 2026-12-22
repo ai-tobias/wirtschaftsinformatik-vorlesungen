@@ -64,6 +64,8 @@ Schlechte Daten sind fast immer ein Organisationsproblem, kein Technikproblem:
 2. Formuliere fünf Qualitätsregeln für Händlerstammdaten und fünf für Varianten.
 3. Wer sollte bei Velora Data Owner für Händler sein, wer für Artikel?
 
+Erwartungshorizont: [Lösungshinweise zu A·9](../loesungshinweise.md#a9)
+
 ## Kontrollfragen
 
 1. Warum wirken sich Fehler in Stammdaten stärker aus als in Bewegungsdaten?

@@ -75,6 +75,8 @@ Für KI-Anwendungen gilt dasselbe in verschärfter Form: Kosten je Anfrage häng
 2. Welches Verrechnungsverfahren empfiehlst du Velora? Begründe mit der gewünschten Steuerungswirkung.
 3. Lege für das neue Händlerportal fünf Kennzahlen fest, mit denen die Nachbetrachtung nach einem Jahr arbeitet.
 
+Erwartungshorizont: [Lösungshinweise zu D·6](../loesungshinweise.md#d6)
+
 ## Kontrollfragen
 
 1. Warum ist ein steigender Anteil der Betriebskosten ein Warnsignal?

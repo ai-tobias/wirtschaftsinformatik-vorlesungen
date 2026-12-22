@@ -68,6 +68,8 @@ Das Raster aus A·3, angewandt auf den Auftragsweg:
 
 Zeichne den Informationsfluss eines Händlerauftrags durch die heutige Velora-Landschaft. Markiere jede Stelle, an der Daten von Hand übertragen oder mit Verzögerung weitergegeben werden. Welche drei Stellen kosten Velora vermutlich am meisten?
 
+Erwartungshorizont: [Lösungshinweise zu B·1](../loesungshinweise.md#b1)
+
 ## Kontrollfragen
 
 1. Warum gliedert Mertens nach Funktionsbereichen und nicht nach Technik?

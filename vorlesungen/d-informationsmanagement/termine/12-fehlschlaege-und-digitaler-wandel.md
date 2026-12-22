@@ -64,6 +64,8 @@ Die zwölf Termine folgen einem Bogen: Strategie und Governance setzen den Rahme
 2. Welche Stufe des digitalen Wandels erreicht Velora mit der ERP-Erneuerung? Was wäre nötig, um die dritte Stufe zu erreichen?
 3. Schreibe eine Seite für die Geschäftsführung: „Was wir aus gescheiterten ERP-Projekten anderer lernen“.
 
+Erwartungshorizont: [Lösungshinweise zu D·12](../loesungshinweise.md#d12)
+
 ## Kontrollfragen
 
 1. Warum sind die Zahlen des Chaos-Reports umstritten?

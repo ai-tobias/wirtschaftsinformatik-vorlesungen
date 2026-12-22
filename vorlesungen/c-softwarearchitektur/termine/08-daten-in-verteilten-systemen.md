@@ -62,6 +62,10 @@ Für KI-Anwendungen kommt eine weitere Datenart hinzu: **Einbettungen** (Embeddi
 2. Entscheide für Bestandsanzeige im Portal, Kreditlimitprüfung, Preisliste und Seriennummernzuordnung, ob Verfügbarkeit oder Konsistenz Vorrang hat.
 3. Velora will einen Assistenten für Servicehandbücher bauen. Wie stellst du sicher, dass er nach einer Handbuchänderung nicht den alten Stand zitiert?
 
+**Zum Ausprobieren:** [Connected Systems](https://vinhoven.de/lab/connected), eine Bestellung über Schnittstellen und von Hand im Vergleich, mit Ausfall einzelner Dienste.
+
+Erwartungshorizont: [Lösungshinweise zu C·8](../loesungshinweise.md#c8)
+
 ## Kontrollfragen
 
 1. Was besagt das CAP-Theorem für die Praxis?

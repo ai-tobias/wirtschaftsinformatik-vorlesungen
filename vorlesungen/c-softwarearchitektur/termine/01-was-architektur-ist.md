@@ -63,6 +63,8 @@ Für viele Unternehmen besteht die Landschaft überwiegend aus gekaufter Softwar
 2. Welche drei Entscheidungen in der heutigen Landschaft sind „teuer zu ändern“ und damit Architektur?
 3. Velora hat vier IT-Beschäftigte und zwei externe Dienstleister. Was folgt aus dem Gesetz von Conway für die Zielarchitektur?
 
+Erwartungshorizont: [Lösungshinweise zu C·1](../loesungshinweise.md#c1)
+
 ## Kontrollfragen
 
 1. Warum ist „das, was teuer zu ändern ist“ eine brauchbare Definition von Architektur?

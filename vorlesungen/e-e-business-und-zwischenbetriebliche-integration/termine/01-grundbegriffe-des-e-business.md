@@ -63,6 +63,8 @@ Zwischenbetriebliche Integration senkt **Transaktionskosten**: die Kosten für S
 2. Für welche drei Partnerbeziehungen lohnt sich eine Systemintegration am meisten? Begründe mit Mengen und Fehlern.
 3. Wie würdest du kleine Händler ohne eigene IT einbinden, ohne die Erfassung auf sie abzuwälzen?
 
+Erwartungshorizont: [Lösungshinweise zu E·1](../loesungshinweise.md#e1)
+
 ## Kontrollfragen
 
 1. Was unterscheidet E-Business von E-Commerce?

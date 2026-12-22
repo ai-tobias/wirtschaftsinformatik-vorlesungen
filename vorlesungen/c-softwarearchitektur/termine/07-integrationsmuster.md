@@ -62,6 +62,8 @@ KI verändert die Integration auf zwei Wegen. Sprachmodelle helfen beim Bau: Sie
 2. Velora hat neun Systeme. Wie viele Punkt-zu-Punkt-Verbindungen sind möglich? Lohnt sich eine Integrationsplattform?
 3. Das alte ERP kann keine Ereignisse senden. Wie kommt das neue Händlerportal trotzdem zeitnah an Statusänderungen?
 
+Erwartungshorizont: [Lösungshinweise zu C·7](../loesungshinweise.md#c7)
+
 ## Kontrollfragen
 
 1. Wann ist eine gemeinsame Datenbank als Integrationsmuster problematisch?

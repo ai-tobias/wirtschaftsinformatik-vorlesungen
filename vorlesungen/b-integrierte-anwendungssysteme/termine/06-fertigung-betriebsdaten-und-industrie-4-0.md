@@ -74,6 +74,8 @@ Für die Wirtschaftsinformatik ist entscheidend, dass Industrie 4.0 vor allem ei
 2. Berechne die OEE der Lackiererei: geplante Zeit 16 h, Stillstand 2 h, geplante Leistung 60 Rahmen/h, tatsächlich 3 Rahmen/h weniger, 4 % Nacharbeit.
 3. Welche Industrie-4.0-Anwendung würde bei Velora den größten Nutzen stiften? Begründe mit den Zielen der Geschäftsführung.
 
+Erwartungshorizont: [Lösungshinweise zu B·6](../loesungshinweise.md#b6)
+
 ## Kontrollfragen
 
 1. Was ist die Aufgabe eines MES?

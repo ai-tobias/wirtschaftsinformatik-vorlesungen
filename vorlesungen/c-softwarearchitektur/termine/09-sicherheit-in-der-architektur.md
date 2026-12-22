@@ -72,6 +72,8 @@ Für Sprachmodelle kommen eigene Angriffe hinzu, vor allem die **Prompt-Injektio
 2. Führe eine STRIDE-Analyse für den Datenfluss „Händlersystem sendet Bestellung über die Schnittstelle“ durch.
 3. Velora entwickelt eine App, die mit dem E-Bike kommuniziert. Was verlangt der Cyber Resilience Act von Velora?
 
+Erwartungshorizont: [Lösungshinweise zu C·9](../loesungshinweise.md#c9)
+
 ## Kontrollfragen
 
 1. Was ist der Unterschied zwischen Authentifizierung und Autorisierung?

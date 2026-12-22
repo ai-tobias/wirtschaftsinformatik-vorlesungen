@@ -60,6 +60,10 @@ Damit schließt sich der Bogen dieser Vorlesung: Zwischenbetriebliche Integratio
 2. Lege die Grenzen für einen Endkunden-Chatbot fest: Was darf er zusagen, was nicht? Wie wird er geprüft?
 3. Ein Kunde lässt einen Assistenten ein E-Bike bis 4.000 € mit 100 km Reichweite suchen. Was muss Velora bereitstellen, damit seine Räder gefunden und korrekt dargestellt werden?
 
+**Zum Ausprobieren:** [Production Guardrails](https://vinhoven.de/lab/guardrails), ein Assistent mit und ohne Schutz gegen Manipulation und unbelegte Aussagen.
+
+Erwartungshorizont: [Lösungshinweise zu E·12](../loesungshinweise.md#e12)
+
 ## Kontrollfragen
 
 1. Wer profitierte in der Studie von Brynjolfsson et al. am meisten vom KI-Assistenten?

@@ -65,6 +65,10 @@ Viele Partner werden nie EDI oder APIs nutzen. Sie schicken Bestellungen als PDF
 2. Velora vergibt bisher eigene Artikelnummern. Welche Vorteile hätten GTINs für alle Varianten? Was kostet die Umstellung?
 3. Entwirf den Ablauf für Bestellungen kleiner Händler per E-Mail mit automatischer Erfassung und Prüfung.
 
+**Zum Ausprobieren:** [Semantic Pipelines](https://vinhoven.de/lab/semantic), Nachrichten an einen Shop werden automatisch Themen zugeordnet, Unsicheres geht an einen Menschen.
+
+Erwartungshorizont: [Lösungshinweise zu E·2](../loesungshinweise.md#e2)
+
 ## Kontrollfragen
 
 1. Wozu dient ein Lieferavis?

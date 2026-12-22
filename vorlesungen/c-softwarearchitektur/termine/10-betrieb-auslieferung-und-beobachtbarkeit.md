@@ -76,6 +76,8 @@ NIS2, DORA und Cyber Resilience Act verlangen Meldungen bei erheblichen Vorfäll
 2. Lege drei SLIs und SLOs für das Händlerportal fest und begründe die Werte.
 3. Das Team hat vier Personen. Wie organisierst du Bereitschaft und Alarme, ohne die Leute zu verschleißen?
 
+Erwartungshorizont: [Lösungshinweise zu C·10](../loesungshinweise.md#c10)
+
 ## Kontrollfragen
 
 1. Welche vier Kennzahlen misst DORA?

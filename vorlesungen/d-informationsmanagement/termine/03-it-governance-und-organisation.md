@@ -69,6 +69,8 @@ Eine einfache, wirksame Form für ein mittelständisches Unternehmen ist ein **R
 2. Welche Organisationsform passt zu Velora? Begründe mit Größe und Zielen.
 3. Entwirf die Struktur eines KI-Registers für Velora und trage zwei denkbare Anwendungen ein.
 
+Erwartungshorizont: [Lösungshinweise zu D·3](../loesungshinweise.md#d3)
+
 ## Kontrollfragen
 
 1. Was unterscheidet Governance von Management?

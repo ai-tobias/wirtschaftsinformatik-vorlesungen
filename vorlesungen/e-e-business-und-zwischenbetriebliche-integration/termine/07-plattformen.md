@@ -50,6 +50,8 @@ Eine neue Art von Plattform entsteht um große Sprachmodelle: Wenige Anbieter st
 2. Könnte Velora selbst eine Plattform betreiben, etwa für gebrauchte Velora-Räder mit Batteriepass oder für Werkstätten? Wer wären die Seiten, und wie würdest du das Henne-Ei-Problem lösen?
 3. Welche Pflichten aus dem DSA hätte Velora als Betreiber eines solchen Marktplatzes?
 
+Erwartungshorizont: [Lösungshinweise zu E·7](../loesungshinweise.md#e7)
+
 ## Kontrollfragen
 
 1. Was ist ein indirekter Netzwerkeffekt?

@@ -61,6 +61,8 @@ Sprachmodelle helfen beim Formulieren, Prüfen auf Lücken und Widersprüche und
 3. Erstelle eine Risikoliste mit den sieben größten Risiken der ERP-Erneuerung und je einer Gegenmaßnahme.
 4. Wie würdest du das Vorhaben in Stufen schneiden, die jeweils eigenen Nutzen bringen?
 
+Erwartungshorizont: [Lösungshinweise zu D·7](../loesungshinweise.md#d7)
+
 ## Kontrollfragen
 
 1. Wann passt ein sequenzielles Vorgehensmodell besser als ein agiles?

@@ -61,6 +61,8 @@ Die m:n-Beziehung „enthält“ hat eigene Attribute: Menge und vereinbarter Pr
 
 Zeichne ein ER-Modell für Händler, Bestellung, Modell, Variante und Seriennummer. Achte auf die Kardinalitäten: Kann eine Seriennummer zu mehreren Bestellungen gehören? Wie bildest du ab, dass ein Akku ausgetauscht wird?
 
+Erwartungshorizont: [Lösungshinweise zu A·7](../loesungshinweise.md#a7)
+
 ## Kontrollfragen
 
 1. Wann bekommt eine Beziehung eigene Attribute?

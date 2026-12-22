@@ -75,6 +75,8 @@ IT-Rechnungen beruhen auf Schätzungen, und Schätzungen für große Vorhaben si
 2. Berechne den Kapitalwert der Alternativen mit 8 % Zinssatz. Welche Annahme verändert das Ergebnis am stärksten?
 3. Entwirf eine Nutzwertanalyse mit fünf bis sieben Kriterien. Lege die Gewichte vor der Bewertung fest und begründe sie.
 
+Erwartungshorizont: [Lösungshinweise zu D·5](../loesungshinweise.md#d5)
+
 ## Kontrollfragen
 
 1. Warum ist die Amortisationsdauer allein kein gutes Entscheidungskriterium?

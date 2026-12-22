@@ -78,6 +78,8 @@ Einige Qualitätsziele haben an Gewicht gewonnen:
 2. Lege RTO und RPO für ERP, Webshop und Händlerportal fest und begründe sie mit den Kosten eines Ausfalls.
 3. Erstelle einen Qualitätsbaum mit den drei wichtigsten Zielen. Wo liegen die Zielkonflikte?
 
+Erwartungshorizont: [Lösungshinweise zu C·2](../loesungshinweise.md#c2)
+
 ## Kontrollfragen
 
 1. Was macht eine Qualitätsanforderung prüfbar?

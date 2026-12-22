@@ -60,6 +60,8 @@ Schumann, Hess und Hagenhoff haben die betriebswirtschaftlichen Grundfragen der 
 2. Velora überlegt, Wartungsabos selbst anzubieten (Inspektion, Akkutausch, Diebstahlversicherung). Welche Anwendungssysteme bräuchte Velora dafür, die ein reiner Hersteller nicht hat?
 3. Händler wollen Produktbilder und Texte für ihre eigenen Webshops. Welche Lehre aus der Medienwirtschaft hilft Velora dabei?
 
+Erwartungshorizont: [Lösungshinweise zu B·12](../loesungshinweise.md#b12)
+
 ## Kontrollfragen
 
 1. Warum ist IT in einer Bank „Produktionssystem“?

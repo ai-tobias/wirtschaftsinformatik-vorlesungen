@@ -75,6 +75,8 @@ KI-Dienste sind ein eigener Beschaffungsfall. Zu klären sind:
 2. Velora lagert die Lohnabrechnung aus. Welche Leistungen und Pflichten muss der Vertrag regeln?
 3. Welches Wissen muss Velora im Haus behalten, wenn der Betrieb des neuen ERP an einen Dienstleister vergeben wird?
 
+Erwartungshorizont: [Lösungshinweise zu D·8](../loesungshinweise.md#d8)
+
 ## Kontrollfragen
 
 1. Was unterscheidet Customizing, Erweiterung und Modifikation?

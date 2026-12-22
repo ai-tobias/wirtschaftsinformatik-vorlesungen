@@ -8,6 +8,7 @@
 | **Voraussetzungen** | keine; ein Grundverständnis betrieblicher Abläufe hilft |
 | **Fallstudie** | [Velora GmbH](../../FALLSTUDIE.md), ein erfundener E-Bike-Hersteller |
 | **Abschluss** | Projekt „Velora verstehen“ (siehe unten) |
+| **Üben und prüfen** | [Lösungshinweise](loesungshinweise.md) zu allen Velora-Aufgaben, [Probeklausur](pruefung.md) mit neuem Fall |
 
 ## Lernziele
 

@@ -66,6 +66,8 @@ Architekturen erodieren, wenn niemand hinschaut. Gegenmittel:
 2. Entwirf einen Strangler-Fig-Plan, mit dem Velora das Händlerportal und den Datenaustausch zum alten ERP schrittweise ablöst, bevor das neue ERP kommt. Was wandert in welcher Reihenfolge?
 3. Formuliere drei Fitnessfunktionen für die Velora-Zielarchitektur.
 
+Erwartungshorizont: [Lösungshinweise zu C·12](../loesungshinweise.md#c12)
+
 ## Kontrollfragen
 
 1. Warum überschreibt man ein ADR nicht, wenn sich die Entscheidung ändert?

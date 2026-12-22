@@ -56,6 +56,8 @@ Werden diese Anforderungen früh berücksichtigt, sind sie überschaubar. Nachtr
 2. Velora verkauft Räder mit App-Anbindung. Wie lange muss Velora Software-Aktualisierungen bereitstellen, und wie organisiert Velora das?
 3. Formuliere fünf Anforderungen an den Shop, die sich aus dem Barrierefreiheitsstärkungsgesetz ergeben.
 
+Erwartungshorizont: [Lösungshinweise zu E·11](../loesungshinweise.md#e11)
+
 ## Kontrollfragen
 
 1. Was ist die Button-Lösung?

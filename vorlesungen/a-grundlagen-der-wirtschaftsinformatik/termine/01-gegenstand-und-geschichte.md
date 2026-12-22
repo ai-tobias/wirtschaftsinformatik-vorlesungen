@@ -56,6 +56,8 @@ Die Berufsfelder sind so breit wie das Fach: IT-Beratung und Systemeinführung, 
 
 Lies die [Beschreibung der Velora GmbH](../../../FALLSTUDIE.md). Ordne jedes der sieben Systeme der Velora-Landschaft der Epoche zu, deren Leitbild es am ehesten entspricht. Was sagt dir das Ergebnis über die Lage der IT-Abteilung?
 
+Erwartungshorizont: [Lösungshinweise zu A·1](../loesungshinweise.md#a1)
+
 ## Kontrollfragen
 
 1. Was ist der eigene Gegenstand der Wirtschaftsinformatik?

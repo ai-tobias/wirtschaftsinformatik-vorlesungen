@@ -71,6 +71,8 @@ Sicherheit und Datenschutz überschneiden sich, sind aber nicht dasselbe: Ein pe
 2. Welche personenbezogenen Daten verarbeitet Velora? Denke an Endkunden über Händler, Leasingnehmer und Beschäftigte.
 3. Nenne die fünf Maßnahmen, mit denen ein Team von vier Leuten die Sicherheit von Velora am stärksten verbessern kann.
 
+Erwartungshorizont: [Lösungshinweise zu A·11](../loesungshinweise.md#a11)
+
 ## Kontrollfragen
 
 1. Was ist der Unterschied zwischen Informationssicherheit und Datenschutz?

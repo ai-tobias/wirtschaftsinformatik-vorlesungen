@@ -70,6 +70,8 @@ Wer diese Fähigkeiten in Architektur und Organisation verankert, erfüllt die m
 2. Für welche Verarbeitung bei Velora wäre eine Datenschutz-Folgenabschätzung nötig?
 3. Velora stellt E-Bikes mit App-Anbindung her. Welche der Rechtsakte aus den Abschnitten 3 und 4 betreffen Velora, und was muss im Produkt vorgesehen werden?
 
+Erwartungshorizont: [Lösungshinweise zu D·11](../loesungshinweise.md#d11)
+
 ## Kontrollfragen
 
 1. Wann ist eine Datenschutz-Folgenabschätzung nötig?

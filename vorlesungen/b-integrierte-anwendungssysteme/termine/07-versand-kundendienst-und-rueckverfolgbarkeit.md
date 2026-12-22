@@ -64,6 +64,8 @@ Was früher eine Qualitätsentscheidung war, wird zunehmend rechtlich gefordert:
 2. Ein Zellhersteller meldet ein Problem mit einer Charge. Beschreibe, wie die Rückrufabfrage im Soll-Zustand abläuft und wie lange sie dauert, im Vergleich zu heute.
 3. Welche Daten über ein Rad sollte Velora Händlern und unabhängigen Werkstätten bereitstellen, auch mit Blick auf den Data Act?
 
+Erwartungshorizont: [Lösungshinweise zu B·7](../loesungshinweise.md#b7)
+
 ## Kontrollfragen
 
 1. Was unterscheidet Vorwärts- und Rückwärtsverfolgung?
