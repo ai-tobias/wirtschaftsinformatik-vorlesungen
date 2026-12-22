@@ -45,7 +45,7 @@ Jede Vorlesung entspricht etwa 150 Stunden (5 ECTS):
 
 ## Forschung in der Lehre
 
-Jeder Termin setzt bei einem Problem der Praxis an und nennt die Forschung, auf die er sich stützt. A·12 führt in die Forschungsmethoden der Wirtschaftsinformatik ein. Studierende, die ein Abschlussarbeitsthema suchen, finden offene Fragen in den Abschnitten „Offene Frage“ des [Forschungsprofils](https://vinhoven.de/lab/forschung) und Themenvorschläge im Abschnitt „Abschlussarbeiten“.
+Jeder Termin setzt bei einem Problem der Praxis an und nennt die Forschung, auf die er sich stützt. A·12 führt in die Forschungsmethoden der Wirtschaftsinformatik ein. Weitere offene Fragen aus der Praxis stehen in den Abschnitten „Offene Frage“ des [Forschungsprofils](https://vinhoven.de/lab/forschung).
 
 ## Anpassen und weitergeben
 
